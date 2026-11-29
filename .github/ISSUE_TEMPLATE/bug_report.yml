@@ -1,0 +1,39 @@
+name: Bug report
+description: Something gives a wrong value, an error, or different output across languages.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Smallest input that shows it
+      description: The data (JSON or JDogo) and the call, cut down as far as you can.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: implementation
+    attributes:
+      label: Implementation
+      multiple: true
+      options: [Java, Python, TypeScript / JavaScript, CLI, MCP server or proxy, jdogo.dev website or playground]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "2.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Java, Python or Node version and operating system.

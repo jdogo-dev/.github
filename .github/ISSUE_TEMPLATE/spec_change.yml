@@ -1,0 +1,29 @@
+name: Spec change
+description: Propose a change to the JDogo format (open it in jdogo-spec).
+labels: [spec]
+body:
+  - type: markdown
+    attributes:
+      value: Format changes affect every implementation, so they are agreed here first. Please open this in [jdogo-spec](https://github.com/khaledmos3ad/jdogo-spec/issues/new/choose).
+  - type: textarea
+    id: rule
+    attributes:
+      label: Rule to add or change
+      description: Written so it can be tested, like the numbered rules in SPEC_2.1.md.
+    validations:
+      required: true
+  - type: textarea
+    id: documents
+    attributes:
+      label: Documents that would read differently
+      description: Example JDogo text, the value it reads as today, and the value it would read as.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: compat
+    attributes:
+      label: Compatibility
+      options: [Every valid document still reads the same (minor), Some documents read differently (major), Clarification only (patch)]
+    validations:
+      required: true

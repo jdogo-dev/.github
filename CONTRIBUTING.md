@@ -6,10 +6,11 @@ Thank you for helping. JDogo is a format with three implementations that must wr
 
 | Repository | Change it for |
 |---|---|
-| [jdogo-spec](https://github.com/khaledmos3ad/jdogo-spec) | The format's rules and the shared fixtures. Format changes start here. |
-| [jdogo](https://github.com/khaledmos3ad/jdogo) | The Java reference implementation, integrations, CLI, MCP, the jdogo.dev website and playground, benchmarks |
-| [jdogo-python](https://github.com/khaledmos3ad/jdogo-python) | The Python package |
-| [jdogo-js](https://github.com/khaledmos3ad/jdogo-js) | The TypeScript / JavaScript package |
+| [jdogo-spec](https://github.com/jdogo-dev/jdogo-spec) | The format's rules and the shared fixtures. Format changes start here. |
+| [jdogo](https://github.com/jdogo-dev/jdogo) | The jdogo.dev website and playground, docs, benchmarks, demos, cross-language fuzzers |
+| [jdogo-java](https://github.com/jdogo-dev/jdogo-java) | The Java reference implementation, integrations (Spring, MCP), the CLI |
+| [jdogo-python](https://github.com/jdogo-dev/jdogo-python) | The Python package |
+| [jdogo-js](https://github.com/jdogo-dev/jdogo-js) | The TypeScript / JavaScript package |
 
 ## How to contribute
 

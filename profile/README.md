@@ -4,9 +4,10 @@
 
 | | |
 |---|---|
-| [jdogo](https://github.com/khaledmos3ad/jdogo) | Java reference implementation, MCP server and proxy, CLI, the jdogo.dev website and playground |
-| [jdogo-python](https://github.com/khaledmos3ad/jdogo-python) | `pip install jdogo` |
-| [jdogo-js](https://github.com/khaledmos3ad/jdogo-js) | `npm install jdogo` |
-| [jdogo-spec](https://github.com/khaledmos3ad/jdogo-spec) | The specification and the shared fixtures |
+| [jdogo](https://github.com/jdogo-dev/jdogo) | The hub: the jdogo.dev website and playground, docs, benchmarks, demos |
+| [jdogo-java](https://github.com/jdogo-dev/jdogo-java) | `dev.jdogo:jdogo-core`: the Java reference implementation, MCP server and proxy, CLI |
+| [jdogo-python](https://github.com/jdogo-dev/jdogo-python) | `pip install jdogo` |
+| [jdogo-js](https://github.com/jdogo-dev/jdogo-js) | `npm install jdogo` |
+| [jdogo-spec](https://github.com/jdogo-dev/jdogo-spec) | The specification and the shared fixtures |
 
 Try it: **[jdogo.dev/playground](https://jdogo.dev/playground)**

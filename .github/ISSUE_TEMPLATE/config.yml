@@ -1,10 +1,10 @@
 blank_issues_enabled: false
 contact_links:
   - name: Question or idea
-    url: https://github.com/khaledmos3ad/jdogo/discussions
+    url: https://github.com/jdogo-dev/jdogo/discussions
     about: Ask and discuss in GitHub Discussions.
   - name: Security vulnerability
-    url: https://github.com/khaledmos3ad/jdogo/security/advisories/new
+    url: https://github.com/jdogo-dev/jdogo/security/advisories/new
     about: Report privately. Please do not open a public issue.
   - name: Documentation and playground
     url: https://jdogo.dev

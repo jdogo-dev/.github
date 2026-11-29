@@ -8,11 +8,11 @@
 | 2.0.x | Security fixes only |
 | < 2.0 | No |
 
-This covers every JDogo repository: [jdogo](https://github.com/khaledmos3ad/jdogo) (Java, the CLI, the MCP server and proxy, the jdogo.dev server), [jdogo-python](https://github.com/khaledmos3ad/jdogo-python) and [jdogo-js](https://github.com/khaledmos3ad/jdogo-js).
+This covers every JDogo repository: [jdogo-java](https://github.com/jdogo-dev/jdogo-java) (Java, the CLI, the MCP server and proxy), [jdogo](https://github.com/jdogo-dev/jdogo) (the jdogo.dev website and playground), [jdogo-python](https://github.com/jdogo-dev/jdogo-python) and [jdogo-js](https://github.com/jdogo-dev/jdogo-js).
 
 ## Reporting a vulnerability
 
-Please do not open a public issue. Report it privately through GitHub: open the affected repository's **Security** tab and choose **Report a vulnerability** (for example [jdogo](https://github.com/khaledmos3ad/jdogo/security/advisories/new)).
+Please do not open a public issue. Report it privately through GitHub: open the affected repository's **Security** tab and choose **Report a vulnerability** (for example [jdogo](https://github.com/jdogo-dev/jdogo/security/advisories/new)).
 
 Include the affected package and version, what an attacker can do, and the smallest input or steps that show it. We acknowledge reports within 3 working days, agree on a fix and a disclosure date with you, and credit you in the advisory unless you prefer otherwise.
 

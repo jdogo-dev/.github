@@ -1,3 +1,5 @@
+<a href="https://jdogo.dev"><img src="https://jdogo.dev/assets/readme/hero.svg" alt="The same five records cost 121 tokens as JSON, 83 as TOON and 67 as JDogo" width="100%"></a>
+
 ## JDogo
 
 **Half the tokens. Every value back.**
@@ -6,9 +8,10 @@ JDogo is a compact, lossless text format for structured data, built for language
 
 | Measured | |
 |---|---|
-| Prompt tokens, 60 production payloads (o200k) | **−53% vs JSON, −30% vs TOON** |
+| Prompt tokens, 60 production payloads (o200k) | **−54% vs JSON, −31% vs TOON 4.4** |
 | Exact round trips, 200 cases including torture tests | **200 of 200** |
 | Counting questions answered right with `ask()` | **150 of 150**, against 74 when models read rows |
+| Reading accuracy, 6 models × 74 questions | **Same as JSON**, with 42% fewer prompt tokens |
 
 ```bash
 pip install jdogo        # Python 3.9+

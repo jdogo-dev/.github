@@ -18,7 +18,8 @@
   <a href="https://youtu.be/r4_eN3yPzdk"><strong>▶ Watch Film (1:47)</strong></a> ·
   <a href="https://jdogo.dev/docs">Docs</a> ·
   <a href="https://jdogo.dev/benchmarks">Benchmarks</a> ·
-  <a href="https://jdogo.dev/docs/sdks">All 11 Languages</a>
+  <a href="https://jdogo.dev/docs/sdks">All 11 Languages</a> ·
+  <a href="https://github.com/jdogo-dev/jdogo/discussions"><strong>Discussions</strong></a>
 </p>
 
 <p align="center">

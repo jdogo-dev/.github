@@ -38,7 +38,7 @@
 | **Long agent sessions, data changing every turn** (proxy 4.4) | **316 / 432** correct (Claude Haiku) · **90 / 96** (Codex) | vs `182/432` and `76/96` with raw JSON; simulated workloads |
 | **Exact counting with `ask()`** (5 models × 50 queries) | **250 / 250** exact (**−94.0%** tokens) | vs `222/250` reading rows (`513` vs `8,546` avg tokens) |
 
-<sub>Known issue in proxy 4.4.0: arithmetic between columns (`price * qty`) is done in floating point and can be off while the answer says checked; the fix is [in review](https://github.com/jdogo-dev/jdogo-mcp-proxy/pull/34).</sub>
+<sub>Arithmetic between columns (`price * qty`) is exact since proxy 4.4.1; 4.4.0 used floating point and could be off while the answer said checked, so upgrade if you pinned it.</sub>
 
 ```bash
 npx -y @jdogo/mcp-proxy -- <your-mcp-server>   # Zero-code MCP agent proxy

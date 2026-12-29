@@ -36,6 +36,7 @@
 | **Zero-code MCP Proxy** (`@jdogo/mcp-proxy`) | **−29.0%** Claude Code cost | **−18.6%** Codex · **−12.1%** Antigravity |
 | **Adaptive handles on real MCP tools** (proxy 4.0, 720 runs) | **40–90% less** per correct answer | vs whole tables as TOON or JSON, in Codex, Claude Code and Antigravity |
 | **Long agent sessions, data changing every turn** (proxy 4.4) | **316 / 432** correct (Claude Haiku) · **90 / 96** (Codex) | vs `182/432` and `76/96` with raw JSON; simulated workloads |
+| **A week of log files as one table** (`lens`, proxy 4.5) | **−43% to −62%** per correct answer (Claude Haiku 4.5, Sonnet 5) | **−4% to −10%** Gemini, vs each agent's own shell; every lens answer right; Codex not measured |
 | **Exact counting with `ask()`** (5 models × 50 queries) | **250 / 250** exact (**−94.0%** tokens) | vs `222/250` reading rows (`513` vs `8,546` avg tokens) |
 
 <sub>Arithmetic between columns (`price * qty`) is exact since proxy 4.4.1; 4.4.0 used floating point and could be off while the answer said checked, so upgrade if you pinned it.</sub>
@@ -55,7 +56,7 @@ npm install jdogo                               # TypeScript / Node 18+ (npm)
 | [**jdogo**](https://github.com/jdogo-dev/jdogo) | Hub: benchmarks, playground API, demos, cross-language fuzzing | [jdogo.dev](https://jdogo.dev) |
 | [**jdogo-spec**](https://github.com/jdogo-dev/jdogo-spec) | Spec 2.3.2 & shared conformance fixtures (305 vectors) | Apache-2.0 |
 | [**jdogo-python**](https://github.com/jdogo-dev/jdogo-python) | Python 3.9+ · FastAPI, Flask, pandas, LangChain, `ask()` | [PyPI](https://pypi.org/project/jdogo/) |
-| [**jdogo-mcp-proxy**](https://github.com/jdogo-dev/jdogo-mcp-proxy) | `@jdogo/mcp-proxy`: zero-code MCP proxy — handles, exact `jdogo_ctx` answers, delta sync, `lens`, fresh answers | [npm](https://www.npmjs.com/package/@jdogo/mcp-proxy) · [MCP registry](https://registry.modelcontextprotocol.io) |
+| [**jdogo-mcp-proxy**](https://github.com/jdogo-dev/jdogo-mcp-proxy) | `@jdogo/mcp-proxy`: zero-code MCP proxy — handles, exact `jdogo_ctx` answers, delta sync, `lens` (many files as one table since 4.5), fresh answers | [npm](https://www.npmjs.com/package/@jdogo/mcp-proxy) · [MCP registry](https://registry.modelcontextprotocol.io) |
 | [**jdogo-js**](https://github.com/jdogo-dev/jdogo-js) | TypeScript / JS · Express, Next.js, Vercel AI SDK | [npm](https://www.npmjs.com/package/jdogo) |
 | [**jdogo-java**](https://github.com/jdogo-dev/jdogo-java) | Java 17+ & Kotlin · compiled schema (`0.91 ms`), Spring Boot, Jackson, CLI | [Maven Central](https://central.sonatype.com/artifact/dev.jdogo/jdogo-core) |
 | [**jdogo-go**](https://github.com/jdogo-dev/jdogo-go) | Go 1.26+ native codec | [pkg.go.dev](https://pkg.go.dev/github.com/jdogo-dev/jdogo-go/v3) |
